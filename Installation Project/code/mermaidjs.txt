@@ -1,0 +1,16 @@
+erDiagram
+    LOCATION ||--o{ READING : has
+
+    LOCATION {
+        int location_id PK
+        string location_name
+    }
+
+    READING {
+        int reading_id PK
+        int location_id FK
+        datetime timestamp
+        float temperature_celsius
+        float humidity_percent
+        float noise_decibels
+    }
